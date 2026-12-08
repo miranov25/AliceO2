@@ -11,7 +11,7 @@
 
 #include "AODNative/Codecs.h"
 #include "AODNative/Errors.h"
-#include "Endian.h"
+#include "AODNativeEndian.h"
 #include <bit>
 #include <cstring>
 #include <lz4.h>

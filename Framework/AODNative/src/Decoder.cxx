@@ -12,7 +12,7 @@
 #include "AODNative/Decoder.h"
 #include "AODNative/Codecs.h"
 #include "AODNative/Errors.h"
-#include "Endian.h"
+#include "AODNativeEndian.h"
 #include "Cursor.h"
 #include <atomic>
 #include <bit>

@@ -13,7 +13,7 @@
 #define O2_FRAMEWORK_AODNATIVE_CURSOR_H_
 
 #include "AODNative/Errors.h"
-#include "Endian.h"
+#include "AODNativeEndian.h"
 #include <bit>
 #include <cstdint>
 #include <cstring>
